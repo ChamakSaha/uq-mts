@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "UQ-MTS: Graph-free joint uncertainty quantification for multivariate time-series forecasting"
+authors:
+  - family-names: Saha
+    given-names: Chamak
+    affiliation: Florida State University
+date-released: 2026-12-10
+license: MIT
+type: software

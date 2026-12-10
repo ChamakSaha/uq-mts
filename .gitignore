@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+# temporary per-worker result files (merged into results/experiments/*.csv)
+results/experiments/parts/
+
+# data files are not redistributed here: run `python scripts/download_data.py` (see data/README.md)
+data/raw/*.csv

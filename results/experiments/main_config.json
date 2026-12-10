@@ -1,0 +1,38 @@
+{
+  "args": {
+    "datasets": [
+      "ETTh2",
+      "Exchange",
+      "ILI"
+    ],
+    "models": [
+      "VAR",
+      "DLinear",
+      "GPVar",
+      "UQ-MTS"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "lookbacks": null,
+    "horizons": [
+      1
+    ],
+    "epochs": 50,
+    "patience": 5,
+    "data_dir": "/content/uq-mts/data/raw",
+    "device": "cuda",
+    "threads": null,
+    "out": "results/experiments/main.csv",
+    "save_preds": true
+  },
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "device": "cuda",
+  "torch_threads": 1,
+  "hardware": "Tesla T4"
+}

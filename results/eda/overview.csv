@@ -1,0 +1,4 @@
+dataset,domain,variables,timesteps,timesteps_used,frequency,coverage,train_rows,val_rows,test_rows,lookback_L,checksum_ok,source
+ETTh2,Energy,7,17420,14400,hourly,Jul 2016 - Jun 2018 (real timestamps),8640,2880,2880,96,True,"Zhou et al., Informer (AAAI 2021); github.com/zhouhaoyi/ETDataset"
+Exchange,Finance,8,7588,7588,daily (business days),1990 - 2016 (date column is a placeholder index),5311,760,1517,96,True,"Lai et al., LSTNet (SIGIR 2018); github.com/laiguokun/multivariate-time-series-data"
+ILI,Public health,7,966,966,weekly,CDC weeks 2002-W40 to 2021-W13 (date column is a placeholder index),676,97,193,24,True,"US CDC ILINet via Wu et al., Autoformer (NeurIPS 2021)"

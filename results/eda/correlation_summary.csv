@@ -1,0 +1,4 @@
+dataset,mean_|r|_levels,mean_|r|_changes,strongest_levels,strongest_changes
+ETTh2,0.3488233049643175,0.28066369588386475,High useless load - Middle useless load: +0.83; High useful load - High useless load: +0.81; High useful load - Middle useless load: +0.70,High useless load - Middle useless load: +0.90; High useful load - Middle useful load: +0.79; High useful load - High useless load: +0.78
+Exchange,0.4835758199760651,0.3247203585037401,AUD - NZD: +0.89; AUD - CAD: +0.86; CHF - NZD: +0.82,AUD - NZD: +0.80; GBP - CHF: +0.64; AUD - CAD: +0.54
+ILI,0.7443990733914493,0.5013505105727207,% weighted ILI - % unweighted ILI: +0.99; ILI patients aged 5-24 - ILI patients (total): +0.97; ILI patients aged 0-4 - ILI patients (total): +0.96,% weighted ILI - % unweighted ILI: +0.94; ILI patients aged 5-24 - ILI patients (total): +0.93; ILI patients aged 0-4 - ILI patients (total): +0.88

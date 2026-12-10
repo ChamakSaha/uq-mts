@@ -1,0 +1,29 @@
+\begin{tabular}{llcccc}
+\toprule
+Dataset & Metric & VAR & DLinear & GPVar & UQ-MTS \\
+\midrule
+ETTh2 & MAE $\downarrow$ & 0.167 & 0.160 $\pm$ 0.002 & \underline{0.160 $\pm$ 0.001} & \textbf{0.153 $\pm$ 0.004} \\
+ETTh2 & RMSE $\downarrow$ & 0.266 & \textbf{0.256 $\pm$ 0.001} & 0.269 $\pm$ 0.001 & \underline{0.264 $\pm$ 0.009} \\
+ETTh2 & CRPS $\downarrow$ & \underline{0.124} & -- & 0.125 $\pm$ 0.001 & \textbf{0.123 $\pm$ 0.007} \\
+ETTh2 & PICP $\to$95 & 93.2 & -- & \underline{94.3 $\pm$ 0.7} & \textbf{95.6 $\pm$ 0.7} \\
+ETTh2 & MPIW (width) & 0.853 & -- & 0.967 $\pm$ 0.029 & 1.007 $\pm$ 0.135 \\
+ETTh2 & ES $\downarrow$ & \underline{0.439} & -- & 0.443 $\pm$ 0.002 & \textbf{0.435 $\pm$ 0.022} \\
+ETTh2 & NLL $\downarrow$ & \textbf{-1.88} & -- & \underline{-1.72 $\pm$ 0.35} & 1.36 $\pm$ 0.96 \\
+\midrule
+Exchange & MAE $\downarrow$ & 0.028 & 0.029 $\pm$ 0.001 & \underline{0.027 $\pm$ 0.000} & \textbf{0.027 $\pm$ 0.000} \\
+Exchange & RMSE $\downarrow$ & \underline{0.060} & 0.061 $\pm$ 0.001 & 0.060 $\pm$ 0.000 & \textbf{0.060 $\pm$ 0.000} \\
+Exchange & CRPS $\downarrow$ & 0.023 & -- & \underline{0.023 $\pm$ 0.000} & \textbf{0.023 $\pm$ 0.000} \\
+Exchange & PICP $\to$95 & \textbf{96.7} & -- & \underline{96.9 $\pm$ 0.7} & 97.4 $\pm$ 0.6 \\
+Exchange & MPIW (width) & 0.203 & -- & 0.203 $\pm$ 0.014 & 0.210 $\pm$ 0.015 \\
+Exchange & ES $\downarrow$ & 0.083 & -- & \textbf{0.082 $\pm$ 0.001} & \underline{0.082 $\pm$ 0.002} \\
+Exchange & NLL $\downarrow$ & -8.86 & -- & \textbf{-10.39 $\pm$ 0.40} & \underline{-9.92 $\pm$ 0.48} \\
+\midrule
+ILI & MAE $\downarrow$ & 0.258 & \underline{0.245 $\pm$ 0.008} & 0.246 $\pm$ 0.004 & \textbf{0.236 $\pm$ 0.003} \\
+ILI & RMSE $\downarrow$ & \textbf{0.435} & 0.452 $\pm$ 0.013 & 0.462 $\pm$ 0.004 & \underline{0.450 $\pm$ 0.004} \\
+ILI & CRPS $\downarrow$ & 0.209 & -- & \underline{0.187 $\pm$ 0.004} & \textbf{0.180 $\pm$ 0.001} \\
+ILI & PICP $\to$95 & 81.3 & -- & \underline{91.8 $\pm$ 1.0} & \textbf{91.9 $\pm$ 0.6} \\
+ILI & MPIW (width) & 0.752 & -- & 1.119 $\pm$ 0.049 & 1.046 $\pm$ 0.042 \\
+ILI & ES $\downarrow$ & 0.663 & -- & \underline{0.602 $\pm$ 0.010} & \textbf{0.578 $\pm$ 0.005} \\
+ILI & NLL $\downarrow$ & 20.88 & -- & \textbf{4.04 $\pm$ 3.22} & \underline{7.27 $\pm$ 8.31} \\
+\bottomrule
+\end{tabular}

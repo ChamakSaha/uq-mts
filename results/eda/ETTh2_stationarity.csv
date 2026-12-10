@@ -1,0 +1,8 @@
+variable,description,ADF_p_level,ADF_p_diff,level_stationary_5%
+HUFL,High useful load,1.0123321654130948e-08,0.0,True
+HULL,High useless load,0.0001567200892901594,0.0,True
+MUFL,Middle useful load,0.001193978958200125,0.0,True
+MULL,Middle useless load,0.00023888743066216263,0.0,True
+LUFL,Low useful load,0.1319580610007024,0.0,False
+LULL,Low useless load,0.013151752694934956,0.0,True
+OT,Oil temperature,0.005816097489276418,0.0,True

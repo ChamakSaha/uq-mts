@@ -1,0 +1,10 @@
+dataset,model,mean_|actual error corr|,mean_|predicted corr|,mean_|predicted - actual|
+ETTh2,VAR,0.232,0.271,0.084
+ETTh2,GPVar,0.235,0.29,0.104
+ETTh2,UQ-MTS,0.229,0.341,0.187
+Exchange,VAR,0.298,0.323,0.145
+Exchange,GPVar,0.274,0.394,0.159
+Exchange,UQ-MTS,0.273,0.274,0.15
+ILI,VAR,0.415,0.481,0.164
+ILI,GPVar,0.479,0.603,0.181
+ILI,UQ-MTS,0.479,0.456,0.143

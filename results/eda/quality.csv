@@ -1,0 +1,4 @@
+dataset,missing_values,non_numeric_cells,duplicate_timestamps,regular_time_step,time_step,duplicate_rows,all_zero_rows,unchanged_consecutive_rows,constant_columns,negative_values,extreme_values_|z|>5
+ETTh2,0,0,0,True,0 days 01:00:00,380,0,372,0,19183,118
+Exchange,0,0,0,True,1 days 00:00:00,182,0,182,0,0,16
+ILI,0,0,0,True,7 days 00:00:00,0,0,0,0,0,82

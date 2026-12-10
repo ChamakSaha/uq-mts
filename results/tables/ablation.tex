@@ -1,0 +1,29 @@
+\begin{tabular}{llccc}
+\toprule
+Dataset & Metric & UQ-MTS & w/o Temporal Transformer & w/o Variable Transformer \\
+\midrule
+ETTh2 & MAE $\downarrow$ & \textbf{0.153 $\pm$ 0.004} & 0.156 $\pm$ 0.000 & \underline{0.154 $\pm$ 0.000} \\
+ETTh2 & RMSE $\downarrow$ & \textbf{0.264 $\pm$ 0.009} & 0.269 $\pm$ 0.001 & \underline{0.265 $\pm$ 0.002} \\
+ETTh2 & CRPS $\downarrow$ & \textbf{0.123 $\pm$ 0.007} & 0.127 $\pm$ 0.001 & \underline{0.124 $\pm$ 0.002} \\
+ETTh2 & PICP $\to$95 & \underline{95.6 $\pm$ 0.7} & 96.0 $\pm$ 0.7 & \textbf{95.4 $\pm$ 0.5} \\
+ETTh2 & MPIW (width) & 1.007 $\pm$ 0.135 & 1.075 $\pm$ 0.021 & 1.008 $\pm$ 0.060 \\
+ETTh2 & ES $\downarrow$ & \textbf{0.435 $\pm$ 0.022} & 0.447 $\pm$ 0.002 & \underline{0.437 $\pm$ 0.005} \\
+ETTh2 & NLL $\downarrow$ & 1.36 $\pm$ 0.96 & \textbf{0.21 $\pm$ 1.10} & \underline{1.28 $\pm$ 1.09} \\
+\midrule
+Exchange & MAE $\downarrow$ & \underline{0.027 $\pm$ 0.000} & 0.027 $\pm$ 0.001 & \textbf{0.027 $\pm$ 0.000} \\
+Exchange & RMSE $\downarrow$ & \textbf{0.060 $\pm$ 0.000} & \underline{0.060 $\pm$ 0.000} & 0.060 $\pm$ 0.000 \\
+Exchange & CRPS $\downarrow$ & \underline{0.023 $\pm$ 0.000} & 0.023 $\pm$ 0.001 & \textbf{0.023 $\pm$ 0.001} \\
+Exchange & PICP $\to$95 & \underline{97.4 $\pm$ 0.6} & 97.6 $\pm$ 1.0 & \textbf{96.7 $\pm$ 1.6} \\
+Exchange & MPIW (width) & 0.210 $\pm$ 0.015 & 0.225 $\pm$ 0.040 & 0.203 $\pm$ 0.033 \\
+Exchange & ES $\downarrow$ & \underline{0.082 $\pm$ 0.002} & 0.084 $\pm$ 0.004 & \textbf{0.082 $\pm$ 0.003} \\
+Exchange & NLL $\downarrow$ & \textbf{-9.92 $\pm$ 0.48} & \underline{-9.34 $\pm$ 0.31} & -8.80 $\pm$ 0.43 \\
+\midrule
+ILI & MAE $\downarrow$ & \underline{0.236 $\pm$ 0.003} & 0.236 $\pm$ 0.002 & \textbf{0.235 $\pm$ 0.000} \\
+ILI & RMSE $\downarrow$ & \underline{0.450 $\pm$ 0.004} & 0.455 $\pm$ 0.004 & \textbf{0.450 $\pm$ 0.001} \\
+ILI & CRPS $\downarrow$ & \textbf{0.180 $\pm$ 0.001} & \underline{0.181 $\pm$ 0.001} & 0.183 $\pm$ 0.003 \\
+ILI & PICP $\to$95 & 91.9 $\pm$ 0.6 & \textbf{93.1 $\pm$ 1.7} & \underline{92.3 $\pm$ 0.5} \\
+ILI & MPIW (width) & 1.046 $\pm$ 0.042 & 1.159 $\pm$ 0.093 & 1.124 $\pm$ 0.018 \\
+ILI & ES $\downarrow$ & \textbf{0.578 $\pm$ 0.005} & \underline{0.580 $\pm$ 0.005} & 0.582 $\pm$ 0.004 \\
+ILI & NLL $\downarrow$ & 7.27 $\pm$ 8.31 & \underline{-0.05 $\pm$ 0.88} & \textbf{-0.21 $\pm$ 0.62} \\
+\bottomrule
+\end{tabular}

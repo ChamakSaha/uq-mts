@@ -1,0 +1,36 @@
+{
+  "args": {
+    "datasets": [
+      "ILI"
+    ],
+    "models": [
+      "VAR",
+      "GPVar",
+      "UQ-MTS"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "lookbacks": null,
+    "horizons": [
+      4,
+      12
+    ],
+    "epochs": 50,
+    "patience": 5,
+    "data_dir": "/content/uq-mts/data/raw",
+    "device": "cuda",
+    "threads": null,
+    "out": "results/experiments/horizon.csv",
+    "save_preds": false
+  },
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "device": "cuda",
+  "torch_threads": 1,
+  "hardware": "Tesla T4"
+}
