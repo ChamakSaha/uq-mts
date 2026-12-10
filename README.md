@@ -5,7 +5,7 @@ variable and a full covariance matrix, which gives the uncertainty of each varia
 between variables. A Temporal Transformer models each variable over time, and a Variable Transformer
 models the relationships between variables.
 
-Course project for IDC4290/CIS5930, Florida State University.
+Course project for CIS5930, Florida State University.
 
 <p align="center"><img src="figures/architecture/UQ-MTS_architecture.png" width="90%"></p>
 
