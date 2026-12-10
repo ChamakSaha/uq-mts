@@ -56,26 +56,3 @@ The columns are unnamed (`0`-`6`, `OT`). The currency of each column is **inferr
 | NUM. OF PROVIDERS | number of reporting healthcare providers |
 | OT | total number of patients seen ("TOTAL PATIENTS" in the CDC export) |
 
-## Known quirks (documented, not altered)
-
-1. **Placeholder dates (Exchange, ILI).** The `date` column of these two files is a running index,
-   not the real calendar. No model uses dates; the experiments drop the column.
-   * Exchange: the dates run daily from 1990-01-01 to 2010-10-10, but the data cover 1990-2016 in
-     business days. The exact calendar alignment is not documented by the original authors.
-   * ILI: the dates run weekly from 2002-01-01 to 2020-06-30. Matching the values against a CDC ILINet
-     export shows that the rows are the CDC weeks **2002-W40 to 2021-W13** (week starts 2002-09-29 to
-     2021-03-28). The EDA uses this reconstructed calendar for plots only.
-2. **Column order (Exchange).** The original LSTNet file has New Zealand before Singapore; the TSLib
-   file swaps the last two columns. We keep the TSLib order (the benchmark everyone uses).
-3. **Data revisions (ILI).** The CDC revises past weeks when late reports arrive. 62 of the 966 weeks
-   (all in 2017-2021) differ by more than 1 % from a CDC export downloaded in 2026. We keep the
-   benchmark values so results remain comparable with prior work.
-4. **Unused rows (ETTh2).** Following the Informer protocol, only the first 20 months (14,400 hours:
-   12 / 4 / 4 months for train / validation / test) are used; the last 3,020 hours are not.
-5. **Repeated values.** ETTh2 has 372 hours in which no variable changes from the previous hour, and
-   some loads sit exactly at one value for long periods (e.g. HULL = 0 in 22 % of hours, LULL = 0 in
-   33 %, MUFL = 88.298 in 5.9 %). Exchange has 182 days with no change in any currency (likely
-   holidays carried forward), and CNY is near-constant for long stretches (managed exchange rate).
-   These are properties of the data and are kept.
-
-See `results/eda/EDA_SUMMARY.md` and `notebooks/01_exploratory_data_analysis.ipynb` for the full analysis.
