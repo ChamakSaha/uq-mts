@@ -54,7 +54,7 @@ Or one command per result:
 | Forecast horizon | see step 6 in `reproduce.sh` | `results/experiments/horizon.csv` |
 | Tables and result figures | `python scripts/summarize_results.py` | `results/tables/`, `figures/results/` |
 | Case studies, NLL breakdown, correlation check | `python scripts/analyze_predictions.py` | `figures/results/`, `results/tables/` |
-| LaTeX tables for the paper | `python scripts/make_paper_tables.py` | `results/tables/paper_tables.tex` |
+
 
 **Seeds and logs.** Every neural model is trained with seeds 0, 1 and 2 (tables report the mean).
 The reported numbers are already in `results/`, and each experiment has a `*_config.json` with the
